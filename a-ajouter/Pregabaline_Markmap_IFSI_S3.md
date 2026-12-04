@@ -1,0 +1,274 @@
+# 💊 PRÉGABALINE — MARKMAP
+## **Gabapentinoïde • Antiépileptique • UE 2.11**
+- **🎯 À retenir**
+  - Fixation sur sous-unité α2δ des canaux calciques
+  - Diminue la libération de neurotransmetteurs excitateurs
+  - Indications : douleurs neuropathiques, épilepsie partielle, TAG
+  - EIM : vertiges, somnolence, ataxie, œdèmes
+  - Opioïdes + prégabaline : risque respiratoire grave
+  - Risques mésusage, dépendance, sevrage
+## **🧾 Identification**
+- **DCI**
+  - Prégabaline
+- **Classe**
+  - Antiépileptique
+  - Gabapentinoïde
+  - Ligand α2δ
+- **Voie**
+  - Orale
+- **Formes**
+  - Gélules
+  - Solution buvable selon spécialité
+- **Nom commercial**
+  - Lyrica® et génériques
+## **🎯 Indications adultes**
+- **Douleurs neuropathiques**
+  - Périphériques
+  - Centrales
+- **Épilepsie**
+  - En association
+  - Crises partielles
+  - Avec ou sans généralisation secondaire
+- **Psychiatrie**
+  - Trouble anxieux généralisé (TAG)
+- **⚠️**
+  - Vérifier indication exacte du RCP
+  - Pas un opioïde
+  - Pas une benzodiazépine
+## **⚙️ Mécanisme d’action**
+- **Cible**
+  - Sous-unité α2δ
+  - Canaux calciques voltage-dépendants
+- **Action**
+  - ↓ entrée de calcium dans certaines terminaisons
+  - ↓ libération glutamate
+  - ↓ noradrénaline
+  - ↓ substance P
+  - ↓ hyperexcitabilité neuronale
+- **Effets**
+  - Antalgique neuropathique
+  - Antiépileptique
+  - Anxiolytique dans le TAG
+- **⚠️ Ne pas confondre**
+  - Structure proche du GABA
+  - Pas agoniste GABA
+  - Ne se fixe pas directement sur GABA-A / GABA-B
+## **💊 Administration**
+- **Voie**
+  - Orale
+  - Avec ou sans aliments
+- **Rythme**
+  - Généralement 2 ou 3 prises / jour
+  - Horaires réguliers
+- **Posologie adulte RCP**
+  - 150 à 600 mg / jour
+  - Selon indication, réponse, tolérance
+  - Augmentation progressive prescrite
+- **Insuffisance rénale**
+  - Élimination rénale
+  - Adaptation indispensable
+- **Arrêt**
+  - Jamais brutal
+  - Diminution progressive
+  - Au moins 1 semaine selon RCP
+## **🧬 Pharmacocinétique**
+- **Absorption**
+  - Rapide
+  - Biodisponibilité élevée
+- **Distribution**
+  - Diffusion SNC
+- **Métabolisme**
+  - Très faible
+  - Peu hépatique
+- **Élimination**
+  - Rénale
+  - Principalement inchangée
+- **Conséquence**
+  - Adapter dose à fonction rénale
+## **🚩 Effets indésirables**
+- **Très fréquents / fréquents**
+  - Vertiges
+  - Somnolence
+- **Neurologiques**
+  - Ataxie
+  - Troubles coordination
+  - Confusion
+  - Troubles concentration
+  - Vision trouble / diplopie
+- **Métaboliques / périphériques**
+  - Œdèmes
+  - Prise de poids
+  - Augmentation appétit
+- **Digestifs**
+  - Sécheresse buccale
+  - Constipation
+- **Psychiques**
+  - Humeur dépressive
+  - Idées suicidaires rapportées
+- **Allergiques**
+  - Éruption
+  - Angio-œdème
+## **🚨 Vigilances prioritaires**
+- **Dépression respiratoire**
+  - Opioïdes
+  - Benzodiazépines
+  - Alcool
+  - Autres dépresseurs SNC
+  - Sujet âgé / atteinte respiratoire
+- **Chutes**
+  - Vertiges
+  - Somnolence
+  - Ataxie
+- **Œdèmes**
+  - Chevilles / jambes
+  - Prise de poids
+- **Psychisme**
+  - Dépression
+  - Idées suicidaires
+- **Dépendance**
+  - Mésusage
+  - Augmentation doses
+  - Demandes anticipées
+## **⚠️ Interactions / précautions**
+- **Opioïdes**
+  - Morphine, oxycodone, fentanyl, tramadol…
+  - Dépression SNC / respiratoire
+  - Coma, décès
+- **Sédatifs**
+  - Benzodiazépines
+  - Hypnotiques
+  - Alcool
+  - Autres dépresseurs SNC
+  - ↑ somnolence / chutes / risque respiratoire
+- **Insuffisance rénale**
+  - Risque accumulation
+  - Adapter posologie
+- **Sujet âgé**
+  - Confusion
+  - Chutes
+  - Dépression respiratoire
+## **🧪 Surveillance IDE**
+- **Vigilance**
+  - Somnolence
+  - Baisse conscience
+  - Confusion
+- **Respiration**
+  - FR / amplitude
+  - Pauses
+  - SpO₂ selon contexte
+- **Équilibre**
+  - Vertiges
+  - Ataxie
+  - Chutes
+- **Psychisme**
+  - Humeur
+  - Anxiété
+  - Idées suicidaires
+- **Autres**
+  - Œdèmes / poids
+  - Vision
+  - Créatinine / DFG
+  - Observance / mésusage
+- **Efficacité**
+  - Douleur neuropathique
+  - Crises épileptiques
+  - Symptômes TAG
+## **👩‍⚕️ Rôle IDE**
+- **Avant**
+  - Identité + prescription + dosage + horaire
+  - Vérifier indication et forme
+  - Fonction rénale
+  - Conciliation opioïdes / sédatifs / alcool
+  - Vigilance, respiration, équilibre, humeur
+  - Antécédents de mésusage
+- **Pendant**
+  - Surveiller somnolence et vertiges
+  - Évaluer respiration si facteurs de risque
+  - Rechercher ataxie et chutes
+  - Surveiller œdèmes et poids
+  - Évaluer humeur / idées suicidaires
+  - Évaluer efficacité
+  - Tracer et transmettre
+- **Éducation**
+  - Prise régulière
+  - Pas de conduite si vigilance altérée
+  - Éviter alcool et sédatifs sans avis
+  - Ne pas augmenter ni partager
+  - Ne jamais arrêter brutalement
+## **🛑 Mésusage / dépendance / sevrage**
+- **Dépendance**
+  - Possible même aux doses thérapeutiques
+  - Risque accru si antécédents de dépendance
+- **Mésusage**
+  - Augmentation autonome
+  - Demandes anticipées
+  - Recherche du médicament
+  - Association à substances
+- **Sevrage**
+  - Insomnie, anxiété, nervosité
+  - Céphalées, nausées, diarrhée
+  - Sueurs, douleurs, étourdissements
+  - Humeur dépressive / idées suicidaires
+  - Convulsions possibles
+- **Conduite**
+  - Arrêt progressif prescrit
+  - Minimum 1 semaine selon RCP
+## **🚑 CAT IDE**
+- **Somnolence / confusion**
+  - Sécuriser
+  - Évaluer conscience et respiration
+  - Alerter
+- **Respiration lente / patient difficile à réveiller**
+  - Urgence immédiate
+  - ABC
+  - Renfort / protocole urgence
+- **Chute / ataxie**
+  - Sécuriser
+  - Rechercher traumatisme
+  - Évaluer et transmettre
+- **Angio-œdème**
+  - Visage / langue / gorge
+  - Urgence voies aériennes
+- **Idées suicidaires**
+  - Évaluer risque
+  - Sécuriser
+  - Alerter équipe
+- **Suspicion mésusage / surdosage**
+  - Évaluer clinique et consommations
+  - Alerter médecin
+## **🧠 Situations cliniques**
+- **Prégabaline + morphine, somnolence**
+  - Risque respiratoire
+  - Évaluer conscience / respiration
+  - Alerter selon gravité
+- **Patient âgé qui chute**
+  - Vertiges / somnolence / ataxie
+  - Sécuriser et transmettre
+- **Œdèmes + prise de poids**
+  - Rechercher œdèmes
+  - Suivre poids
+  - Transmettre
+- **Augmentation autonome des doses**
+  - Mésusage / tolérance / dépendance
+  - Questionner sans jugement
+- **Arrêt brutal + anxiété / sueurs**
+  - Évoquer sevrage
+  - Évaluation médicale
+## **🎓 Essentiel partiel**
+- **Prégabaline = gabapentinoïde**
+- **Cible α2δ des canaux calciques**
+- **Douleurs neuropathiques, épilepsie partielle en association, TAG**
+- **Élimination rénale → adapter dose**
+- **EIM : vertiges, somnolence, ataxie, œdèmes, prise de poids**
+- **Opioïdes + prégabaline = dépression respiratoire grave**
+- **Mésusage / dépendance / sevrage**
+- **Arrêt progressif, jamais brutal**
+## **📚 Sources**
+- **BDPM — Prégabaline Teva Santé 75 mg**
+  - https://base-donnees-publique.medicaments.gouv.fr/medicament/68615772/extrait
+- **BDPM — Prégabaline BGR 75 mg**
+  - https://m.base-donnees-publique.medicaments.gouv.fr/rcp-68774365-4
+- **ANSM — Alerte mésusage et dépression respiratoire**
+  - https://ansm.sante.fr/uploads/2021/05/05/20210428-fr-dhpc-pregabaline-v8-finale-ok-ansm.pdf
+- **EMA — Lyrica RCP**
+  - https://www.ema.europa.eu/fr/documents/product-information/lyrica-epar-product-information_fr.pdf

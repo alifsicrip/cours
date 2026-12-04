@@ -1,0 +1,247 @@
+# 💊 PRAZÉPAM — MARKMAP
+## **Anxiolytique • Benzodiazépine • UE 2.11**
+- **🎯 À retenir**
+  - Benzodiazépine anxiolytique
+  - Renforce le GABA-A
+  - Diminue l’activité du SNC
+  - Risques : somnolence, chutes, confusion, dépendance, sevrage
+  - Association opioïdes : dépression respiratoire grave
+  - Traitement bref, dose minimale efficace
+## **🧾 Identification**
+- **DCI**
+  - Prazépam
+- **Classe**
+  - Anxiolytique
+  - Benzodiazépine
+- **Voie**
+  - Orale
+- **Forme / nom**
+  - Comprimé selon spécialité
+  - Lysanxia® et génériques selon disponibilité
+- **Indication**
+  - Manifestations anxieuses sévères et/ou invalidantes
+  - Traitement symptomatique
+  - Aussi bref que possible
+## **⚙️ Mécanisme d’action**
+- **GABA**
+  - Principal neurotransmetteur inhibiteur
+  - Freine l’activité neuronale
+- **Prazépam**
+  - Se fixe sur site spécifique du récepteur GABA-A
+  - Renforce l’action du GABA
+  - ↑ ouverture canal chlorure en présence de GABA
+  - ↓ excitabilité neuronale
+- **Effets**
+  - Anxiolytique
+  - Sédatif
+  - Myorelaxant
+  - Anticonvulsivant
+## **🧬 Pharmacocinétique**
+- **Prodrogue**
+  - Métabolisé en métabolites actifs
+  - Notamment nordazépam / desméthyldiazépam
+- **Métabolisme**
+  - Principalement hépatique
+- **Durée**
+  - Métabolites à longue durée d’action
+  - Risque accumulation
+  - Somnolence résiduelle possible
+- **Élimination**
+  - Principalement urinaire sous forme de métabolites
+## **💊 Administration**
+- **Voie orale**
+  - Respecter dose, horaire, durée
+  - Dose individualisée
+  - Prudence sujet âgé / fragile
+- **Précautions**
+  - Ne pas augmenter seul
+  - Ne pas renouveler seul
+  - Ne pas arrêter brutalement après prise régulière
+## **🚩 Effets indésirables**
+- **SNC**
+  - Somnolence / sédation
+  - Ralentissement psychomoteur
+  - Amnésie antérograde
+  - Confusion / désorientation
+  - Vertiges
+  - Faiblesse musculaire
+- **Comportement**
+  - Réactions paradoxales
+  - Agitation, irritabilité
+  - Agressivité, désinhibition
+  - Cauchemars
+- **Respiration**
+  - Dépression respiratoire
+  - Surtout avec opioïdes / alcool / sédatifs
+- **Dépendance**
+  - Tolérance
+  - Dépendance physique et psychique
+  - Sevrage à l’arrêt
+## **🚨 Alertes**
+- **Sédation majeure**
+  - Patient difficile à réveiller
+  - Altération conscience
+- **Respiration**
+  - FR lente
+  - Respiration superficielle
+  - Pauses / cyanose
+- **Chute**
+  - Traumatisme
+  - Confusion aiguë
+- **Comportement**
+  - Agitation paradoxale
+  - Désinhibition
+- **Association à risque**
+  - Opioïdes
+  - Alcool
+  - Autres dépresseurs SNC
+## **⚠️ Contre-indications / précautions**
+- **Contre-indications majeures selon RCP**
+  - Insuffisance respiratoire sévère
+  - Syndrome apnée du sommeil
+  - Insuffisance hépatique sévère
+  - Myasthénie
+  - Hypersensibilité benzodiazépines
+- **Précautions**
+  - Sujet âgé : confusion, chutes, accumulation
+  - Insuffisance respiratoire
+  - Atteinte hépatique / rénale
+  - Antécédents de dépendance
+  - Dépression / risque suicidaire
+  - Grossesse / allaitement : avis médical
+## **🔄 Interactions**
+- **Opioïdes**
+  - Morphine, oxycodone, fentanyl, tramadol…
+  - Sédation profonde
+  - Dépression respiratoire
+  - Coma / décès
+  - Association à éviter sauf nécessité stricte et surveillance
+- **Alcool**
+  - Majoration sédation
+  - Altération vigilance
+- **Autres sédatifs**
+  - Benzodiazépines / hypnotiques
+  - Antipsychotiques
+  - Antidépresseurs sédatifs
+  - Antihistaminiques H1 sédatifs
+  - Antiépileptiques
+  - Anesthésiques / myorelaxants
+## **🧪 Surveillance IDE**
+- **Vigilance**
+  - Somnolence
+  - Difficulté à réveiller
+  - Confusion
+- **Respiration**
+  - FR, amplitude
+  - SpO₂ selon contexte/protocole
+  - Pauses respiratoires
+- **Psychisme**
+  - Anxiété
+  - Humeur
+  - Agitation paradoxale
+  - Désinhibition
+  - Idées suicidaires selon contexte
+- **Motricité**
+  - Équilibre
+  - Coordination
+  - Faiblesse
+  - Chutes
+- **Traitement**
+  - Durée
+  - Observance
+  - Augmentation des doses
+  - Tolérance / dépendance
+## **👩‍⚕️ Rôle IDE**
+- **Avant**
+  - Identité + prescription + dose + horaire + durée
+  - Vérifier voie
+  - Conciliation médicaments
+  - Rechercher opioïdes, alcool, sédatifs
+  - Évaluer vigilance, FR, cognition, risque chute
+- **Pendant**
+  - Réévaluer anxiété et sédation
+  - Surveiller respiration et vigilance
+  - Rechercher confusion / amnésie
+  - Repérer réactions paradoxales
+  - Transmettre toute anomalie
+- **Éducation**
+  - Pas d’alcool
+  - Pas de conduite si somnolence
+  - Pas d’association sédative sans avis
+  - Pas d’augmentation autonome
+  - Pas d’arrêt brutal
+## **🛑 Dépendance / sevrage**
+- **Dépendance**
+  - Physique et psychique
+  - Possible à dose thérapeutique
+  - Risque augmente avec durée
+- **Sevrage**
+  - Anxiété rebond
+  - Insomnie, irritabilité
+  - Tremblements, sueurs, palpitations
+  - Douleurs, troubles digestifs
+  - Hypersensibilité sensorielle
+  - Confusion, hallucinations, convulsions si grave
+- **Conduite**
+  - Diminution progressive prescrite
+  - Jamais arrêt brutal
+## **🚑 CAT IDE**
+- **Somnolence importante**
+  - Sécuriser
+  - Évaluer conscience et respiration
+  - Alerter selon gravité
+- **Dépression respiratoire**
+  - Urgence
+  - Alerte immédiate
+  - Surveillance ABC
+  - Renfort / urgence selon protocole
+- **Chute / confusion**
+  - Sécuriser
+  - Rechercher traumatisme
+  - Constantes et évaluation clinique
+- **Agitation paradoxale**
+  - Protéger
+  - Évaluer temporalité avec prise
+  - Alerter prescripteur
+- **Surdosage**
+  - Urgence médicale / centre antipoison selon protocole
+  - Surveiller conscience et respiration
+- **Flumazénil**
+  - Antidote dans certaines situations sélectionnées
+  - Décision médicale
+  - Risque convulsions, notamment dépendance / co-ingestion proconvulsivante
+## **🧠 Situations cliniques**
+- **Patient âgé somnolent et instable**
+  - Sécuriser déplacements
+  - Évaluer vigilance et risque chute
+  - Transmettre
+- **Association prazépam + morphine**
+  - Risque dépression respiratoire
+  - Vérifier prescription
+  - Alerter si association non anticipée
+- **Augmentation autonome des prises**
+  - Rechercher tolérance / dépendance
+  - Évaluer anxiété et consommations
+  - Transmettre sans jugement
+- **Arrêt brutal + tremblements**
+  - Évoquer sevrage
+  - Évaluation médicale
+  - Urgence si confusion / convulsions
+## **🎓 Essentiel partiel**
+- **Prazépam = benzodiazépine anxiolytique**
+- **Renforce GABA-A**
+- **Effets : anxiolytique, sédatif, myorelaxant, anticonvulsivant**
+- **Métabolite actif longue durée → accumulation**
+- **EIM : somnolence, amnésie, confusion, chutes, réactions paradoxales**
+- **Opioïdes + benzodiazépines = dépression respiratoire**
+- **Dépendance / tolérance / sevrage**
+- **Traitement bref, dose minimale efficace, arrêt progressif**
+## **📚 Sources**
+- **BDPM — RCP / notice prazépam ou Lysanxia**
+  - https://base-donnees-publique.medicaments.gouv.fr/
+- **ANSM**
+  - https://ansm.sante.fr/
+- **HAS**
+  - https://www.has-sante.fr/
+- **Support pédagogique**
+  - Vérifier le RCP de la spécialité prescrite

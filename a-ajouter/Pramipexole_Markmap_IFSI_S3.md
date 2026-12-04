@@ -1,0 +1,207 @@
+# 💊 PRAMIPEXOLE — MARKMAP
+## **Agoniste dopaminergique • Parkinson • SJSR**
+- **🎯 À retenir**
+  - Agoniste dopaminergique non ergoté
+  - Stimule surtout récepteurs D2 / D3
+  - Mime l’action de la dopamine
+  - EIM majeurs : sommeil brutal, hypotension, hallucinations, impulsivité
+  - Ne jamais arrêter brutalement
+## **🧾 Identification**
+- **DCI**
+  - Pramipexole
+  - Souvent sous forme dichlorhydrate monohydraté
+- **Classe**
+  - Antiparkinsonien
+  - Agoniste dopaminergique
+- **Voie**
+  - Orale
+- **Formes**
+  - LI : libération immédiate
+  - LP : libération prolongée
+- **Noms**
+  - Sifrol® et génériques selon disponibilité
+## **🎯 Indications**
+- **Maladie de Parkinson idiopathique**
+  - Monothérapie ou association lévodopa
+  - Symptômes moteurs
+  - Fluctuations motrices selon stade
+- **SJSR idiopathique modéré à sévère**
+  - Adulte
+  - Selon indication du RCP de la spécialité
+- **⚠️ Vérifier**
+  - Toutes les formes LI/LP n’ont pas nécessairement les mêmes indications
+## **⚙️ Mécanisme**
+- **Parkinson**
+  - Dégénérescence neurones dopaminergiques
+  - ↓ dopamine dans voie nigrostriée
+  - Troubles du contrôle moteur
+- **Pramipexole**
+  - Stimule directement D2 / D3
+  - Mime le signal dopaminergique
+  - Améliore akinésie/bradykinésie, rigidité, tremblement
+- **Résultat**
+  - Soulage les symptômes
+  - Ne guérit pas
+  - Ne stoppe pas la neurodégénérescence
+## **💊 Administration**
+- **LI**
+  - Plusieurs prises / jour
+  - Parkinson : généralement 3 prises
+- **LP**
+  - Une prise / jour
+  - Avaler entier
+  - Ne pas couper, mâcher ou écraser
+- **Général**
+  - Avec ou sans repas selon RCP
+  - Horaires réguliers
+  - Ne pas substituer LI et LP sans prescription
+- **Posologie**
+  - Début faible dose
+  - Augmentation progressive généralement tous les 5 à 7 jours
+  - Parkinson : doses plus élevées que SJSR
+  - SJSR : doses faibles, généralement le soir
+  - Adaptation selon fonction rénale
+- **⚠️ Doses**
+  - Vérifier pramipexole base ou forme sel
+  - Vérifier spécialité et dosage
+## **🚩 Effets indésirables**
+- **Somnolence**
+  - Somnolence diurne
+  - Endormissement soudain sans signe annonciateur
+  - Risque chute / accident
+- **Hypotension orthostatique**
+  - Vertiges au lever
+  - Malaise, syncope
+  - Chutes
+- **Neuropsychiques**
+  - Hallucinations
+  - Confusion
+  - Délire, agitation
+  - Troubles du sommeil
+- **Comportement**
+  - Jeu pathologique
+  - Achats compulsifs
+  - Hypersexualité
+  - Compulsions alimentaires
+- **Moteurs**
+  - Dyskinésies
+  - Mouvements involontaires
+- **Autres**
+  - Nausées / vomissements
+  - Œdèmes périphériques
+  - Prise de poids
+  - DAWS lors réduction/arrêt
+## **🧪 Surveillance IDE**
+- **TA**
+  - Hypotension orthostatique
+  - TA couchée/assise puis debout selon protocole
+- **Vigilance**
+  - Somnolence
+  - Accès de sommeil
+  - Risque conduite / machines
+- **Psychisme**
+  - Hallucinations
+  - Confusion
+  - Humeur
+  - Comportement impulsif
+- **Motricité**
+  - Akinésie
+  - Rigidité
+  - Tremblements
+  - Dyskinésies
+  - Fluctuations
+- **Autres**
+  - Œdèmes / poids
+  - Créatinine / DFG / clairance
+  - Chutes
+  - Observance
+- **SJSR**
+  - Intensité symptômes
+  - Sommeil
+  - Aggravation ou extension symptômes
+## **👩‍⚕️ Rôle IDE**
+- **Avant**
+  - Identité + prescription + dosage + forme LI/LP
+  - Vérifier indication et horaire
+  - Rechercher insuffisance rénale
+  - Évaluer TA, vigilance, cognition, comportement
+  - Rechercher interactions et sédatifs
+- **Pendant**
+  - Surveiller hypotension et chutes
+  - Questionner somnolence / endormissement
+  - Rechercher hallucinations et impulsivité
+  - Surveiller motricité, œdèmes, poids
+  - Transmettre tout changement
+- **Éducation**
+  - Lever progressif
+  - Signaler accès de sommeil, malaise, hallucinations
+  - Pas de conduite si somnolence
+  - Signaler comportements compulsifs
+  - Ne jamais arrêter seul
+## **⚠️ Interactions / précautions**
+- **Antagonistes dopaminergiques**
+  - Certains neuroleptiques
+  - Certains antiémétiques dopaminergiques
+  - Peuvent réduire effet / aggraver Parkinson
+- **Sédatifs / alcool**
+  - ↑ somnolence
+  - ↑ risque chute
+- **Antihypertenseurs**
+  - Vigilance hypotension
+- **Élimination rénale**
+  - Cimétidine, amantadine : interactions possibles
+  - Fonction rénale à contrôler
+- **Précautions**
+  - Troubles psychotiques / hallucinations
+  - Comportements impulsifs
+  - Somnolence préexistante
+## **🛑 Arrêt / sevrage**
+- **Jamais d’arrêt brutal**
+  - Diminution progressive prescrite
+- **DAWS**
+  - Anxiété, panique
+  - Dépression / dysphorie
+  - Fatigue, douleurs, sueurs
+  - Nausées, irritabilité
+- **Syndrome malin**
+  - Fièvre
+  - Rigidité
+  - Altération conscience
+  - Instabilité végétative
+  - Urgence médicale
+## **🧠 Situations cliniques**
+- **Endormissement soudain**
+  - Sécuriser
+  - Alerter
+  - Évaluer conduite / chutes
+- **Vertiges au lever**
+  - Rechercher hypotension orthostatique
+  - TA selon protocole
+  - Sécuriser transferts
+- **Achats compulsifs**
+  - Suspecter trouble contrôle impulsions
+  - Questionner sans jugement
+  - Alerter prescripteur
+- **Hallucinations nouvelles**
+  - Évaluer conscience et danger
+  - Transmettre rapidement
+- **Arrêt brutal**
+  - Alerter médecin
+  - Risque DAWS / syndrome malin
+## **🎓 Essentiel partiel**
+- **Pramipexole = agoniste D2/D3 non ergoté**
+- **Parkinson et, selon spécialité, SJSR**
+- **Mimétique dopamine → améliore symptômes moteurs**
+- **Élimination rénale**
+- **EIM : sommeil brutal, hypotension, hallucinations, impulsivité, dyskinésies, œdèmes**
+- **Ne jamais arrêter brutalement**
+- **Surveillance : TA, vigilance, comportement, motricité, rein, chutes**
+## **📚 Sources**
+- **BDPM — Pramipexole EG**
+  - https://base-donnees-publique.medicaments.gouv.fr/medicament/63489405/extrait
+- **BDPM — Pramipexole Zentiva LP**
+  - https://base-donnees-publique.medicaments.gouv.fr/medicament/66203033/extrait
+- **BDPM — Pramipexole EG 0,18 mg**
+  - https://base-donnees-publique.medicaments.gouv.fr/medicament/61675795/extrait
+- **EMA — Pramipexole Teva**
+  - https://www.ema.europa.eu/fr/documents/product-information/pramipexole-teva-epar-product-information_fr.pdf
